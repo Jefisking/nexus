@@ -415,3 +415,138 @@
         font-size: 24px;
     }
 }
+
+/* =========================
+   CREDITS LINK
+========================= */
+
+.credits-link {
+    display: inline-block;
+    margin-top: 12px;
+    color: #8993a5;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.credits-link:hover {
+    color: #2563eb;
+}
+
+/* =========================
+   CREDITS PAGE
+========================= */
+
+.credits-page {
+    background: #f5f7fb;
+    color: #172033;
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    margin: 0;
+}
+
+.credits-content {
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 100px 30px 40px;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+.credits-back {
+    display: inline-block;
+    margin-bottom: 80px;
+    color: #748096;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s;
+}
+
+.credits-back:hover {
+    color: #2563eb;
+}
+
+.credits-content h1 {
+    font-size: clamp(42px, 6vw, 60px);
+    letter-spacing: -2px;
+    margin: 0;
+}
+
+.credits-content h1 span {
+    color: #2563eb;
+}
+
+.credits-description {
+    color: #748096;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-top: 15px;
+    margin-bottom: 40px;
+}
+
+.credits-card {
+    background: white;
+    padding: 35px;
+    border-radius: 16px;
+    border: 1px solid #e9edf4;
+    box-shadow: 0 5px 20px rgba(20, 35, 60, 0.03);
+}
+
+.credits-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    background: #edf3ff;
+    color: #2563eb;
+    border-radius: 14px;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.credits-card h2 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.credits-card p {
+    color: #748096;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.credits-divider {
+    height: 1px;
+    background: #e9edf4;
+    margin: 25px 0;
+}
+
+.credits-footer {
+    margin-top: 80px;
+    padding-top: 25px;
+    border-top: 1px solid #e5eaf1;
+    color: #8993a5;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    font-weight: bold;
+}
+
+.credits-footer span {
+    color: #2563eb;
+}
+
+@media (max-width: 600px) {
+    .credits-content {
+        padding: 70px 22px 30px;
+    }
+
+    .credits-back {
+        margin-bottom: 60px;
+    }
+
+    .credits-card {
+        padding: 25px;
+    }
+}
