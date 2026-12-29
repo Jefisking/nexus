@@ -114,6 +114,7 @@ function calculate_dotw(date) {
     ];
 
     return {
+        leap_year: leap_year(full_year),
         day: days[number_6],
         day_of_year: dayoftheyear,
         century_code: number_1,
@@ -134,6 +135,7 @@ function display_result() {
         result.innerHTML = `
             <h2>${data.day}</h2>
             <h3>Calculation breakdown</h3>
+            <p>Leap year: ${data.leap_year ? "Yes" : "No"}</p>
             <p>Day of the year: ${data.day_of_year}</p>
             <p>Century code: ${data.century_code}</p>
             <p>Year product: ${data.year_product}</p>
