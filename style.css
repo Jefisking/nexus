@@ -238,7 +238,7 @@
     font-size: 22px;
 }
 
-/* Homepage footer */
+/* Footer */
 
 .home-footer {
     margin-top: 100px;
@@ -254,23 +254,6 @@
 }
 
 .home-footer span {
-    color: #2563eb;
-}
-
-/* Credits link */
-
-.credits-link {
-    display: inline-block;
-    margin-top: 12px;
-    color: #8993a5;
-    font-size: 11px;
-    letter-spacing: 1.5px;
-    font-weight: bold;
-    text-decoration: none;
-    transition: color 0.2s;
-}
-
-.credits-link:hover {
     color: #2563eb;
 }
 
@@ -434,6 +417,25 @@
 }
 
 /* =========================
+   CREDITS LINK
+========================= */
+
+.credits-link {
+    display: inline-block;
+    margin-top: 12px;
+    color: #8993a5;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.credits-link:hover {
+    color: #2563eb;
+}
+
+/* =========================
    CREDITS PAGE
 ========================= */
 
@@ -534,8 +536,6 @@
 .credits-footer span {
     color: #2563eb;
 }
-
-/* Credits mobile layout */
 
 @media (max-width: 600px) {
     .credits-content {
